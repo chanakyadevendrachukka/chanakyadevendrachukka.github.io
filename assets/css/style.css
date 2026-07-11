@@ -448,6 +448,14 @@ footer {
     color: var(--accent-color);
 }
 
+.footer-tagline {
+    font-size: 0.65rem;
+    opacity: 0.4;
+    display: block;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
 /* Mobile Updates */
 @media (max-width: 800px) {
     body {
